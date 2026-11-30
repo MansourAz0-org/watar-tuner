@@ -1976,19 +1976,10 @@ version = "0.8.0"
 source = "git+https://github.com/MansourAz0-org/naghma-core?tag=v0.8.0#eb92d12a06f8ac9b958a97ffc5e46b268c0f0543"
 dependencies = [
  "cpal",
- "naghma-core 0.8.0",
+ "naghma-core",
  "pitchforge",
  "rtrb",
  "serde",
-]
-
-[[package]]
-name = "naghma-core"
-version = "0.6.0"
-source = "git+https://github.com/MansourAz0-org/naghma-core?tag=v0.6.0#eb53bcae8b0e4229d39dc69683f5e3a455b749ee"
-dependencies = [
- "serde",
- "serde_json",
 ]
 
 [[package]]
@@ -4091,7 +4082,7 @@ name = "watar-tuner"
 version = "0.1.0"
 dependencies = [
  "naghma-audio",
- "naghma-core 0.6.0",
+ "naghma-core",
  "pitchforge",
  "serde",
  "serde_json",
